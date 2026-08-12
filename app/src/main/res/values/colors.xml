@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#176B57</color>
+    <color name="primary_dark">#0D4D3E</color>
+    <color name="accent">#F4B942</color>
+    <color name="surface_background">#F4F7F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#BAC7C3</color>
+    <color name="text_primary">#17211E</color>
+    <color name="text_secondary">#52635E</color>
+    <color name="text_hint">#72817C</color>
+    <color name="weather_sunny">#FFF4CC</color>
+    <color name="weather_cloudy">#EEF1F2</color>
+    <color name="weather_rainy">#E2EEF7</color>
+    <color name="weather_snowy">#FAFCFD</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

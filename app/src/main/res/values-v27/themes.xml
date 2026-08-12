@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MyWeather" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
